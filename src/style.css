@@ -1,0 +1,465 @@
+
+/* fi validation */
+.no_background input:invalid:not(:placeholder-shown){
+    border-color: red;
+    background-image: url(../src/Tools/red.jpeg);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: calc(100% - 10px);
+ 
+ }
+ .no_background input:valid:not(:placeholder-shown){
+    border-color: green;
+    background-image: url(../src/Tools/green.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: calc(100% - 10px);
+ 
+ }
+ .no_background input:valid:not(:placeholder-shown),
+ .no_background input:invalid:not(:placeholder-shown){
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: calc(100% - 10px);
+ }
+ 
+ .no_background input:invalid:not(:placeholder-shown) + P{
+    color: red;
+ }
+ 
+ .no_background input:valid:not(:placeholder-shown) + P{
+    color: white;
+ }
+ 
+ .no_background input ~ button[type="Sign In"]{
+    opacity: .82;
+    pointer-events: none;
+ }
+ .no_background input{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+ }
+ .eco{
+     /* glassmorphism */
+
+     background-color: rgba(255, 255, 255, 0.27);
+     backdrop-filter: blur(4px);
+     border-bottom: 2px solid rgba(255, 255, 255, 0.808);
+     box-shadow: 3px 3px 3px rgba(255, 255, 255, 0.089);
+  }
+.bod{
+    background: url(../src/Tools/mood.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.tag-box{
+    background: linear-gradient(to right, #6d4646, #3e682e, #475b81,
+    #5300a0, #757575, #656565);
+    background-size: 200%;
+    animation: animationGradient 2.5s linear infinite;
+    box-shadow: 0 0 15px rgba(rgb(255, 255, 255, 0.3));
+}
+@keyframes animationGradient {
+    to{
+          background-position: 200% ;
+    }
+    
+}
+.subb{
+    background: url(../src/Tools/face.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.constructors{
+   background: rgb(34, 27, 27);
+}
+
+/* formula 1 css */
+#box{
+   background-color: rgba(255, 255, 255, 0.27);
+   backdrop-filter: blur(4px);
+   border: 2px solid rgba(255, 255, 255, 0.808);
+   box-shadow: 3px 3px 3px rgba(255, 255, 255, 0.089);
+}
+#gl{
+   background-color: rgba(255, 255, 255, 0.27);
+   backdrop-filter: blur(4px);
+   border: 2px solid rgba(255, 255, 255, 0.808);
+   box-shadow: 3px 3px 3px rgba(255, 255, 255, 0.089);
+}
+
+.new{
+   background: #4f4f4d;
+}
+#nee{
+   background: #4f4f4d;
+   box-shadow: -20px 20px 60px #2b2b2a,
+               20px -20px 60px #737370;
+}
+#drivers{
+   box-shadow: -20px 20px 60px #2b2b2a,
+   20px -20px 60px #737370;
+}
+#driver{
+   background: #4f4f4d;
+   box-shadow: -14px 14px 28px #464645,
+   14px -14px 28px #585855;
+}
+
+#l1{
+   background-color: rgba(255, 255, 255, 0.27);
+   backdrop-filter: blur(4px);
+   border: 2px solid rgba(255, 255, 255, 0.808);
+   box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+#l11{
+   background-color: rgba(255, 255, 255, 0.27);
+   backdrop-filter: blur(4px);
+   
+   box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+#li:hover{
+   box-shadow: 2px 8px 32px 4px rgba(6, 11, 86, 0.37);
+}
+
+
+
+@keyframes display {
+
+   0%{
+       transform: translateX(100px);
+       opacity: 0;
+   }
+   10%{
+       transform: translateX(0);
+       opacity: 1;
+   }
+   20%{
+       transform: translateX(-100px);
+       opacity: 0;
+   }
+   30%{
+       transform: translateX(-100px);
+       opacity: 0;
+   }
+   100%{
+       transform: translateX(-220px);
+       opacity: 0;
+   }
+   110%{
+      transform: translateX(-250px);
+      opacity: 0;
+  }
+  120%{
+   transform: translateX(-300px);
+   opacity: 0;
+}
+
+}
+.pic-ctn img{
+   position: absolute; 
+
+   opacity: 0; 
+   animation: display 10s infinite  ;   
+}
+img:nth-child(2){
+   animation-delay: 2s;
+   
+}
+img:nth-child(3){
+   animation-delay: 4s;
+}
+img:nth-child(4){
+   animation-delay: 6s;
+}
+img:nth-child(5){
+   animation-delay: 8s;
+}
+img:nth-child(6){
+   animation-delay: 8s;
+}
+
+/* background constant change */
+
+.mybgchange{
+
+   /* background: rgb(175, 175, 243) ; */
+   animation: bgchange 10s infinite       ;
+}
+
+
+ @keyframes bgchange {
+
+
+ 0%{
+      background: rgb(175, 175, 243);
+      animation-delay: 2s;
+  }
+
+ 20%{
+   background: rgb(69, 185, 214);
+   
+ }
+ 30%{
+ 
+  background: rgb(34, 191, 34);
+  animation-delay: 4s;
+ }
+ 50%{
+   background: rgb(234, 143, 53);
+   animation-delay: 6s; 
+ }
+
+ 100%{
+   background: rgb(57, 57, 56);
+   animation-delay: 8s;
+  
+ }
+ 110%{
+   background: rgb(152, 88, 88);
+   animation-delay: 10s;
+  
+ }
+
+} 
+
+
+
+
+
+@keyframes logo {
+
+   0%{
+       transform: translateY(15px);
+       opacity: 0;
+   }
+   10%{
+       transform: translateY(0);
+       opacity: 1;
+   }
+   20%{
+       transform: translateY();
+       opacity: 0;
+   }
+   30%{
+       transform: translateY(-15px);
+       opacity: 0;
+   }
+   100%{
+       transform: translateY();
+       opacity: 0;
+   }
+   110%{
+      transform: translateY();
+      opacity: 0;
+  }
+  120%{
+   transform: translateY();
+   opacity: 0;
+}
+
+}
+
+.logomove img, .texttt{
+   position: absolute; 
+
+   opacity: 0; 
+   animation: logo 10s infinite  ;   
+}
+img:nth-child(2){
+   animation-delay: 2s;
+   
+}
+img:nth-child(3){
+   animation-delay: 4s;
+}
+img:nth-child(4){
+   animation-delay: 6s;
+}
+img:nth-child(5){
+   animation-delay: 8s;
+}
+img:nth-child(6){
+   animation-delay: 8s;
+}
+
+
+
+
+@keyframes text {
+
+   0%{
+       transform: translateY(-25px);
+       opacity: 0;
+   }
+   10%{
+       transform: translateY(0);
+       opacity: 1;
+   }
+   20%{
+       transform: translateY();
+       opacity: 0;
+   }
+   30%{
+       transform: translateY(15px);
+       opacity: 0;
+   }
+   100%{
+       transform: translateY();
+       opacity: 0;
+   }
+   110%{
+      transform: translateY();
+      opacity: 0;
+  }
+  120%{
+   transform: translateY();
+   opacity: 0;
+}
+
+}
+
+.text-change div{
+      position: absolute; 
+
+   opacity: 0; 
+   animation: text 10s infinite  ; 
+}
+
+div:nth-child(2){
+   animation-delay: 2s;
+   
+}
+div:nth-child(3){
+   animation-delay: 4s;
+}
+div:nth-child(4){
+   animation-delay: 6s;
+}
+div:nth-child(5){
+   animation-delay: 8s;
+}
+div:nth-child(6){
+   animation-delay: 8s;
+}
+
+
+
+.wrapper{
+   overflow-x: auto;
+}
+.wrapper::-webkit-scrollbar{
+   width: 0;
+}
+.wrapper .item{
+   /* min-width: 210px; */
+  
+   text-align: center;
+   background-color: rgba(255, 255, 255, 0.27);
+   backdrop-filter: blur(4px);
+   border: 2px solid rgba(255, 255, 255, 0.808);
+   box-shadow: 3px 3px 3px rgba(255, 255, 255, 0.089);
+  
+}
+.wrapper .ite{
+   text-align: center;
+   background-color: rgba(255, 255, 255, 0.27);
+   backdrop-filter: blur(4px);
+   border: 2px solid rgba(255, 255, 255, 0.808);
+   box-shadow: 3px 3px 3px rgba(255, 255, 255, 0.089);
+  
+}
+
+/* loop horizontal movement animation */
+
+.scroll-container{
+   overflow: hidden;
+ }
+ 
+ .scroll-content{
+   display: inline-block;
+   white-space: nowrap;
+   animation: marquee 50s linear infinite;
+ }
+ .scroll-conten{
+   display: inline-block;
+   white-space: nowrap;
+   animation: marquee 3s linear infinite;
+ }
+ @keyframes marquee {
+   0%{
+     transform: translateX(0);
+   }
+   100%{
+     transform: translateX(-50%);
+   }
+ }
+
+ .card{
+ 
+ 
+   position: relative;
+   display: flex;
+   place-content: center;
+   place-items: center;
+   overflow: hidden;
+
+  
+} 
+
+.card::before{
+      content: "";
+      position: absolute;
+      width: 100%;
+      background-image: linear-gradient(180deg, rgb(0, 183, 225), rgb(255, 48, 225), rgb(255, 48, 82));
+      height: 130%;
+      animation: rotBGimg 3s linear infinite;
+      transition: all 0.2s linear;
+}
+.card::after{
+   content: "";
+   position: absolute;
+   inset: 5px;
+   border-radius: 15px ;
+}
+
+@keyframes rotBGimg{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+
+/* pop shadow */
+#pop{
+   box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+#pop:hover{
+   box-shadow: 0 8px 32px 0 rgba(33, 35, 60, 0.37);
+}
+.spons img{
+box-shadow: 6px 8px 12px rgba(31, 38, 135, 0.37);
+}
+.spons img:hover{
+box-shadow:  8px 8px 8px rgba(30, 37, 128, 0.949) ;
+width: 110px;
+transition: all 1s;
+}
+
+#tireDetail, #driverDetail, #engineDetail, #frontDetail, #wingDetail{
+   display: none;
+   box-shadow: 0 8px 32px 0 rgba(33, 35, 60, 0.37);
+}
+ 
+
+
+
+
+ 
+ 
